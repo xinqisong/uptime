@@ -1,21 +1,17 @@
 {
-  "checkedAt": "2026-12-06T16:30:08.481Z",
+  "checkedAt": "2026-12-06T20:37:25.335Z",
   "sites": [
     {
       "slug": "personal-site",
       "name": "个人主站",
       "url": "https://istsong.com/",
       "status": "down",
-      "responseTime": 49,
+      "responseTime": 59,
       "averageResponseTime": 84,
       "code": 200,
       "uptime": "1.90%",
       "startTime": "2026-10-18T15:00:56.962Z",
       "samples": [
-        {
-          "at": "2026-11-19T20:43:00.534Z",
-          "ms": 115
-        },
         {
           "at": "2026-11-20T07:24:07.595Z",
           "ms": 54
@@ -131,6 +127,10 @@
         {
           "at": "2026-12-06T07:41:29.118Z",
           "ms": 49
+        },
+        {
+          "at": "2026-12-06T20:36:47.304Z",
+          "ms": 59
         }
       ]
     },
@@ -139,16 +139,12 @@
       "name": "主站 WWW",
       "url": "https://www.istsong.com/",
       "status": "down",
-      "responseTime": 51,
+      "responseTime": 71,
       "averageResponseTime": 82,
       "code": 200,
       "uptime": "1.90%",
       "startTime": "2026-10-18T15:00:57.482Z",
       "samples": [
-        {
-          "at": "2026-11-19T20:43:12.850Z",
-          "ms": 70
-        },
         {
           "at": "2026-11-20T07:24:19.840Z",
           "ms": 48
@@ -264,6 +260,10 @@
         {
           "at": "2026-12-06T07:41:41.360Z",
           "ms": 51
+        },
+        {
+          "at": "2026-12-06T20:36:59.593Z",
+          "ms": 71
         }
       ]
     },
@@ -272,16 +272,12 @@
       "name": "技术笔记",
       "url": "https://blog.istsong.com/",
       "status": "up",
-      "responseTime": 148,
-      "averageResponseTime": 233,
+      "responseTime": 134,
+      "averageResponseTime": 232,
       "code": 200,
       "uptime": "100.00%",
       "startTime": "2026-10-18T15:00:57.878Z",
       "samples": [
-        {
-          "at": "2026-11-19T20:43:13.068Z",
-          "ms": 189
-        },
         {
           "at": "2026-11-20T07:24:20.091Z",
           "ms": 216
@@ -397,6 +393,10 @@
         {
           "at": "2026-12-06T07:41:41.540Z",
           "ms": 148
+        },
+        {
+          "at": "2026-12-06T20:36:59.764Z",
+          "ms": 134
         }
       ]
     }
