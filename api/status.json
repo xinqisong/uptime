@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T15:15:47.679Z",
+  "checkedAt": "2026-12-12T02:43:30.583Z",
   "sites": [
     {
       "slug": "personal-site",
@@ -9,7 +9,7 @@
       "responseTime": 83,
       "averageResponseTime": 85,
       "code": 200,
-      "uptime": "1.73%",
+      "uptime": "1.71%",
       "startTime": "2026-10-18T15:00:56.962Z",
       "samples": [
         {
@@ -142,7 +142,7 @@
       "responseTime": 48,
       "averageResponseTime": 82,
       "code": 200,
-      "uptime": "1.73%",
+      "uptime": "1.71%",
       "startTime": "2026-10-18T15:00:57.482Z",
       "samples": [
         {
