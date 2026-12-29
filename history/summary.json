@@ -13,10 +13,10 @@
     "time": 81,
     "timeDay": 60,
     "timeWeek": 78,
-    "timeMonth": 72,
+    "timeMonth": 73,
     "timeYear": 81,
     "dailyMinutesDown": {
-      "2026-12-29": 1202,
+      "2026-12-29": 1344,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
@@ -107,7 +107,7 @@
     "timeMonth": 78,
     "timeYear": 81,
     "dailyMinutesDown": {
-      "2026-12-29": 1202,
+      "2026-12-29": 1344,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
@@ -195,7 +195,7 @@
     "time": 232,
     "timeDay": 182,
     "timeWeek": 206,
-    "timeMonth": 235,
+    "timeMonth": 232,
     "timeYear": 232,
     "dailyMinutesDown": {}
   }
