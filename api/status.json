@@ -1,21 +1,17 @@
 {
-  "checkedAt": "2026-12-30T02:50:46.256Z",
+  "checkedAt": "2026-12-30T06:39:37.807Z",
   "sites": [
     {
       "slug": "personal-site",
       "name": "个人主站",
       "url": "https://istsong.com/",
       "status": "down",
-      "responseTime": 78,
+      "responseTime": 60,
       "averageResponseTime": 81,
       "code": 200,
       "uptime": "1.29%",
       "startTime": "2026-10-18T15:00:56.962Z",
       "samples": [
-        {
-          "at": "2026-12-19T05:20:59.419Z",
-          "ms": 66
-        },
         {
           "at": "2026-12-19T12:20:21.773Z",
           "ms": 54
@@ -131,6 +127,10 @@
         {
           "at": "2026-12-29T20:01:58.938Z",
           "ms": 78
+        },
+        {
+          "at": "2026-12-30T06:39:00.427Z",
+          "ms": 60
         }
       ]
     },
@@ -139,16 +139,12 @@
       "name": "主站 WWW",
       "url": "https://www.istsong.com/",
       "status": "down",
-      "responseTime": 135,
+      "responseTime": 60,
       "averageResponseTime": 81,
       "code": 200,
       "uptime": "1.29%",
       "startTime": "2026-10-18T15:00:57.482Z",
       "samples": [
-        {
-          "at": "2026-12-19T05:21:11.662Z",
-          "ms": 53
-        },
         {
           "at": "2026-12-19T12:20:34.038Z",
           "ms": 62
@@ -264,6 +260,10 @@
         {
           "at": "2026-12-29T20:02:11.357Z",
           "ms": 135
+        },
+        {
+          "at": "2026-12-30T06:39:12.690Z",
+          "ms": 60
         }
       ]
     },
@@ -272,16 +272,12 @@
       "name": "技术笔记",
       "url": "https://blog.istsong.com/",
       "status": "up",
-      "responseTime": 238,
+      "responseTime": 226,
       "averageResponseTime": 232,
       "code": 200,
       "uptime": "100.00%",
       "startTime": "2026-10-18T15:00:57.878Z",
       "samples": [
-        {
-          "at": "2026-12-19T05:21:11.797Z",
-          "ms": 107
-        },
         {
           "at": "2026-12-19T12:20:34.212Z",
           "ms": 145
@@ -397,6 +393,10 @@
         {
           "at": "2026-12-29T20:02:12.036Z",
           "ms": 238
+        },
+        {
+          "at": "2026-12-30T06:39:12.951Z",
+          "ms": 226
         }
       ]
     }
